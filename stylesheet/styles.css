@@ -1,0 +1,191 @@
+body{
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container{
+    flex: 1;
+}
+
+header{
+    background-color: #1F2937;
+    color: #F9FAf8;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-direction: column;
+}
+.containerone{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid; */
+    width: 70%;
+    /* height: 70px; */
+}
+.headerone p{
+    font-size: 24px;
+    color:#F9FAF8;
+    font-weight: 600;
+}
+.headertwo li{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+.headertwo > ul{
+    display: flex;
+    gap: 80px;
+    list-style: none;
+}
+.containertwo{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid; */
+    padding: 50px 0 80px 0;
+    width: 70%;    
+    /* height: 70px; */
+}
+.bigtext{
+    font-size: 48px;
+    font-weight: 900;
+    color:#F9FAF8;
+
+
+}
+.containertwodivone{
+       /* border: 1px solid; */
+       width: 50%;
+       max-width: 50%;
+
+}
+.containertwodivtwo{
+       /* border: 1px solid; */
+       width: 50%;
+
+}
+.containertwodivtwo img{
+    height: auto;
+    width: 100%;
+}
+.containertwodivone p{
+    font-size: 16px;
+    color: #E5E7EB;
+ 
+}
+.btn{
+    background-color: #3882F6;
+    border: none;
+    color: #E5E7EB;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+
+/* skills section */
+
+
+.white{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 100px;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+.whitetextdiv p{
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 900;
+}
+.whiteimgdiv{
+    display: flex;
+    gap: 20px;
+    width: 62%;
+    justify-content: center;
+
+}
+.whiteimgdiv img{
+    width: 200px;
+    border-radius: 20px;
+    border: 3px solid #3882F6;
+
+}
+.card{
+  
+    flex: 1;
+}
+
+/* inspiring quote section  */
+
+.quote{
+    background-color: #E5E7EB;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+}
+.quotecontainer{
+        width: 62%;
+}
+.up p{
+    /* text-align: left; */
+    color: #1F2937;
+    font-weight: 300;
+    font-size: 36px;
+    margin-bottom: 0;
+
+}
+.down p{
+    margin: 0;
+    font-size: 20px;
+    text-align: right;
+    padding-right: 40px;
+}
+
+/* call to action section  */
+
+.bluewhite{
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.blue{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 62%;
+    padding: 30px 80px;
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border-radius: 12px;
+    
+}
+.blue p{
+    margin: 0;
+    padding: 0;
+}
+.textblue{
+    color: #F9FAF8;
+    font-size: larger;
+    margin: 0;
+    padding: 0;
+}
+.bluewhite .btn{
+    border: 1px solid;
+}
+
+
+
+/* footer section  */
+
+footer{
+    display: flex;
+    justify-content: center;
+    color: #E5E7EB;
+    background-color: #1F2937;
+    padding: 25px;
+    
+}
